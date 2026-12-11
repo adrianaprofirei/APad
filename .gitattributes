@@ -1,0 +1,8 @@
+windows/** linguist-vendored
+linux/**   linguist-vendored
+macos/**   linguist-vendored
+ios/**     linguist-vendored
+*.cpp      linguist-vendored
+*.h        linguist-vendored
+*.cc       linguist-vendored
+CMakeLists.txt linguist-vendored
